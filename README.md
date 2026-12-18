@@ -14,7 +14,7 @@ and deployment muss GitHub Actions ausgewählt sein. `CNAME` enthält die eigene
 
 ## Aufbau
 
-- `index.html`: Onepager mit Trauung und Feier, Ablauf, „Für euere Planung“, Anreise
+- `index.html`: Onepager mit Trauung und Feier, Ablauf, „Für eure Planung“, Anreise
   und Unterkunft, Rückmeldung sowie anschließend dem Kuchen- und Dessertbuffet.
 - `pages/datenschutz.html`: separate Datenschutzhinweise.
 - `css/style.css`: Basisgestaltung und wasserblaue Farbflächen.
@@ -36,8 +36,8 @@ unterstützt; verwendet die Abschnittslinks der Hauptseite.
 - `assets/Otter-rund.png`: Ottermotiv im Einstieg; Groß-/Kleinschreibung beachten.
 - `assets/paarfoto-rund.png`: Paarfoto im Rückmeldebereich.
 - `assets/lageplan-erlangen-gesamt.webp`: Karte mit Kirche und Hotels.
-- Die sechs nummerierten Blatt-SVGs werden im CSS referenziert. Der Selektor für
-  das fünfte Blatt passt derzeit nicht auf die verschachtelte Rückmeldungsüberschrift.
+- Die sechs nummerierten Blatt-SVGs werden im CSS referenziert. Das fünfte Blatt
+  wird über die verschachtelte Rückmeldungsüberschrift eingebunden.
 - `assets/Otter_isoliert.png` wird zusätzlich als übersteuerte Hintergrunddefinition
   in `css/onepager.css` referenziert.
 
